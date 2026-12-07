@@ -3,3 +3,8 @@
 build/
 local.properties
 *.apk
+.idea/
+*.iml
+*.jks
+*.keystore
+keystore.properties
